@@ -1,0 +1,12 @@
+{
+  "limite_notificacoes_dia": 40,
+  "conversas": [
+    {"nome": "Turma da faculdade", "tipo": "grupo", "participantes": 62, "mensagens_dia": 140, "notificacoes_dia": 38, "silenciada": false, "horario_silencio": ""},
+    {"nome": "Mãe (pessoal)", "tipo": "pessoal", "participantes": 2, "mensagens_dia": 15, "notificacoes_dia": 12, "silenciada": false, "horario_silencio": ""},
+    {"nome": "Avisos do bairro", "tipo": "grupo", "participantes": 210, "mensagens_dia": 30, "notificacoes_dia": 0, "silenciada": true, "horario_silencio": "sempre"}
+  ],
+  "amostras": [
+    {"conversa": "Turma da faculdade", "autor": "leo", "texto": "@todos prova mudou de sala", "hora": "08:05"},
+    {"conversa": "Mãe (pessoal)", "autor": "mãe", "texto": "Bom dia! Dormiu bem?", "hora": "07:30"}
+  ]
+}
